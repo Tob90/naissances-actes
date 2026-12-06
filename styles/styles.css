@@ -1,7 +1,33 @@
-body, html {
-    padding: 0;
+@media screen and(max-width: 768px) {
+    body {
+        width: 50%;
+        padding: 0;
+    }
+    .header {
+        flex-direction: column;
+        align-items: center;
+    }
+    .nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    .nav ul li {
+        margin: 5px 0;
+    }
+    .footer div {
+        font-size: 12px;
+        padding: 10px;
+    }
+}
+
+
+
+body {
     margin: 0;
-    background-color: #c6c6cd;
+    padding: 0 auto;
+    width: 80%;
+    height: 100vh;
+    gap: 40px;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
 .container {
@@ -9,19 +35,14 @@ body, html {
 }
 
 .header {
-    background-color: #210101;
-    border-radius: 25px;
-    border: 5px solid #606802;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-top: 5px;
 }
 
 .nav {
     border-radius: 5px;
     margin-left: 5px;
-
 }
 
 
@@ -33,72 +54,64 @@ body, html {
 .nav ul li {
     float: left;
     border-radius: 18px;
-    box-shadow: #edd204 2px 5px 3px;
     font-weight: bold;
     margin: 3px;
-    border: #606802 solid 5px;
     padding-right: 10px;
-    background-color: #471616;
 }
 
 .nav ul li :hover {
-    background-color: #edd204;
-    color: #f8f9f9;
-    box-shadow: #f7e203 3x 6px 4px;
+    color: #067878;
     transform: scale(1.1);
     transition: background 0.8s, color 0.9s, all 4s;
     text-transform: uppercase;
     border-radius: 25px;
-    border: #217b03 solid 4px;
 }
 
 .link {
     text-decoration: none;
-    color: #f130bb;
 }
 
 .logo {
-    background-color: #471616;
-    border: 4px solid #e7f308;
+  
     text-decoration: none;
-    box-shadow: #edd204 3px 6px 4px;
-    border-radius: 50px;
-    color: #f42d94;
+    box-shadow: #5d0202 3px 3px 4px;
+    border-radius: 30px;
+
 }
 
 .header h1 {
-    font-size: 12px;
+    font-size: 16px;
     margin-top: 2px;
     margin-left: 0;
-    margin-right: 15px;
+    margin-right: 30px;
+
 }
 
 
 .logo :hover {
-    background-color: #edd204;
     color: #f8f9f9;
-    box-shadow: #f7e203 2px 4px 2px;
-    transform: scale(1.1);
+    transform: scale(1.2);
     transition: background 0.8s, color 0.9s, all 4s;
-    border-radius: 20px;
-    border: #217b03 solid 4px;
-    padding: 1 auto;
 }
 
 
  .section .titre{
   
     cursor: pointer;
+    color: #e08f31;
+    padding: 0 auto;
 }
 
-.section .titre :hover {
-    transform: scale(1.2);
-    transition: background-color 0.7s, color 0.5s, all 3s;
-    border-radius: 30px;
-    border: #606802 5px solid;
+
+.titre {
+    cursor: pointer;
 }
  
-
+.titre:hover {
+    color: #f0f4f2;
+    transition: color 0.9s, all 4s;
+    transform: scale(1.2);
+}
 
 .center {
     text-align: center;
@@ -111,17 +124,11 @@ body, html {
     margin: 35px;
 }
 
-.description {
-    border: #e08f31;
-    border-radius: 10px;
-    display: inline;
-    padding: 10px;
-}
 
 .description img {
     height: 100px;
     margin-bottom: 50px;
-    border: #e08f31 5px solid;
+    border: #f1f0ee 5px solid;
     border-radius: 60px;
 }
 
@@ -129,9 +136,9 @@ body, html {
     background-color: #640f02;
     border-radius: 20px;
     border: #217b03 4px solid;
-    height: 10px;
+    height: 20px;
     color: #f4eef1;
-    font-size: 18px;
+    font-size: 12px;
     font-weight: bolder;
     display: flex;
     padding: 15px;
@@ -146,24 +153,24 @@ body, html {
 }
 
 .image :hover {
-    color: #e08f31;
-    background-color: #1e1e1c;
     transition: background-color 0.6s, color 0.8s, all 5s;
-    transform: scale(1.4);
+    transform: scale(1.1);
 }
 
-.footer {
-    margin-top: 305px;
-    margin-left: 250px;
-    margin-right: 200px;
-    margin-bottom: 10px;
-}
 
 .footer div {
     text-align: center;
     font-weight: bold;
     font-size: 15px;
-    padding: 30px;
+    padding: 10px;
+    font-style: italic;
+}
+
+.signature {
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 5px;
     font-style: italic;
 }
 
@@ -173,8 +180,8 @@ body, html {
 
 .lien ul li {
     display: inline;
-    margin: 50px;
-    padding: 30px;
+    margin: 10px;
+    padding: 10px;
     color: #165700;
     font-size: 20px;
     font-weight: bold;
